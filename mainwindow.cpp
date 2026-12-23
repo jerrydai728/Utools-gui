@@ -36,6 +36,6 @@ void MainWindow::onActionAboutTriggered()
 
 void MainWindow::onActionAbout_QTTriggered()
 {
-    QApplication::aboutQt();
+    qApp->aboutQt();
 }
 
