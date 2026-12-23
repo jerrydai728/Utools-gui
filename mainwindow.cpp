@@ -9,6 +9,7 @@ MainWindow::MainWindow(QWidget *parent)
     connect(ui->actionExit,&QAction::triggered,this,&MainWindow::onActionExitTriggered);
     connect(ui->actionAbout_QT, &QAction::triggered, this, &MainWindow::onActionAbout_QTTriggered);
     connect(ui->actionAbout, &QAction::triggered, this, &MainWindow::onActionAboutTriggered);
+    ui->lcdNumber->display(2);
 }
 
 
