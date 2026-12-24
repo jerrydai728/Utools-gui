@@ -4,6 +4,9 @@
 #include <QMainWindow>
 #include <QMessageBox>
 #include <QApplication>
+#include <QDateTime>
+#include <QTimer>
+#include <QProcess>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -21,6 +24,8 @@ public:
 
 private slots:
 
+    void updateTime();
+
 
     void onActionExitTriggered();
 
@@ -28,7 +33,12 @@ private slots:
 
     void onActionAbout_QTTriggered();
 
+
 private:
     Ui::MainWindow *ui;
+    QTimer *mainclock;
+    void hwinfo();
+
+
 };
 #endif // MAINWINDOW_H

@@ -6,10 +6,15 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    mainclock = new QTimer(this);
     connect(ui->actionExit,&QAction::triggered,this,&MainWindow::onActionExitTriggered);
     connect(ui->actionAbout_QT, &QAction::triggered, this, &MainWindow::onActionAbout_QTTriggered);
     connect(ui->actionAbout, &QAction::triggered, this, &MainWindow::onActionAboutTriggered);
-    ui->lcdNumber->display(2);
+    connect(mainclock,&QTimer::timeout,this,&MainWindow::updateTime);
+    mainclock->start(100);
+    ui->infotext->setText(tr("<p>Host name: %1</p>"
+                             "<p></p>"
+                             ));
 }
 
 
@@ -40,3 +45,14 @@ void MainWindow::onActionAbout_QTTriggered()
     qApp->aboutQt();
 }
 
+void MainWindow::updateTime(){
+    ui->date->setText(tr("%1").arg(QLocale().toString(QDate::currentDate())));
+    ui->lcdNumber->display(QTime::currentTime().toString("HH:mm:ss"));
+}
+
+void MainWindow::hwinfo(){
+    QProcess process(this);
+    process.setProgram("lib/hwinfo.exe");
+    process.waitForStarted();
+    process.waitForFinished();
+}
