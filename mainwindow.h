@@ -6,7 +6,12 @@
 #include <QApplication>
 #include <QDateTime>
 #include <QTimer>
+#include <QHostInfo>
 #include <QProcess>
+#include <QFile>
+#include <QTextStream>
+#include <QDir>
+#include <QStandardPaths>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -34,11 +39,16 @@ private slots:
     void onActionAbout_QTTriggered();
 
 
+    void onPushButtonClicked();
+
 private:
     Ui::MainWindow *ui;
     QTimer *mainclock;
     void hwinfo();
-
+    QDate countdown;
+    QDir  appdata;
+    void loadcountdown();
+    void makeappdata();
 
 };
 #endif // MAINWINDOW_H
