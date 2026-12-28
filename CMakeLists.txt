@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.19)
 project(Utools-gui LANGUAGES CXX)
 
-find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets LinguistTools Network)
+find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets LinguistTools Network Gui)
 
 qt_standard_project_setup()
 
@@ -23,6 +23,7 @@ target_link_libraries(Utools-gui
         Qt::Core
         Qt::Widgets
         Qt::Network
+        Qt::Gui
 )
 
 install(TARGETS Utools-gui
