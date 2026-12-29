@@ -164,7 +164,7 @@ void MainWindow::hwinfo(){
     QString aux=pwshcmd("(Get-CimInstance Win32_SoundDevice).Name");
     aux.replace("\r","");
     aux.replace("\n","</center><center>");
-    QString nw=pwshcmd("(Get-NetAdapter -Physical | Where-Object Status -eq \"Up\").InterfaceDescription");
+    QString nw=pwshcmd("\"(Get-NetAdapter -Physical | Where-Object Status -eq \"Up\").InterfaceDescription\"");
     nw.replace("\r","");
     nw.replace("\n","</center><center>");
     ui->infotext->setText(tr("<p>Host name:</p>"
