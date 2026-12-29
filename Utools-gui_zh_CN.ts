@@ -87,7 +87,7 @@
     </message>
     <message>
         <location filename="mainwindow.ui" line="382"/>
-        <location filename="mainwindow.cpp" line="302"/>
+        <location filename="mainwindow.cpp" line="303"/>
         <source>Open</source>
         <translation type="unfinished">打开</translation>
     </message>
@@ -202,145 +202,145 @@
         <translation type="unfinished">关于QT</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="112"/>
+        <location filename="mainwindow.cpp" line="113"/>
         <source>About %1</source>
         <translation type="unfinished">关于%1</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="113"/>
+        <location filename="mainwindow.cpp" line="114"/>
         <source>&lt;h3&gt;%1 %2&lt;/h3&gt;&lt;p&gt;by JerryDai (c) 2026&lt;/p&gt;</source>
         <translation type="unfinished">&lt;h3&gt;%1 %2&lt;/h3&gt;&lt;p&gt;by JerryDai (c) 2026&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="126"/>
+        <location filename="mainwindow.cpp" line="127"/>
         <source>%1</source>
         <translation type="unfinished">%1</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="137"/>
+        <location filename="mainwindow.cpp" line="138"/>
         <source>Days to %1: %2 days.</source>
         <translation type="unfinished">到%1:%2天。</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="140"/>
+        <location filename="mainwindow.cpp" line="141"/>
         <source>%1: Right Today</source>
         <translation type="unfinished">%1：就在今天</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="143"/>
+        <location filename="mainwindow.cpp" line="144"/>
         <source>%1: Passed</source>
         <translation type="unfinished">%1：过了</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="170"/>
+        <location filename="mainwindow.cpp" line="171"/>
         <source>&lt;p&gt;Host name:&lt;/p&gt;&lt;center&gt;%1&lt;/center&gt;&lt;p&gt;Machine Model NO.:&lt;/p&gt;&lt;center&gt;%2&lt;/center&gt;&lt;p&gt;Windows version:&lt;/p&gt;&lt;center&gt;%3&lt;/center&gt;&lt;p&gt;Processor:&lt;/p&gt;&lt;center&gt;%4&lt;/center&gt;&lt;p&gt;Base board:&lt;center&gt;%5&lt;/center&gt;&lt;p&gt;GPU:&lt;/p&gt;&lt;center&gt;%6&lt;/center&gt;&lt;p&gt;RAM:&lt;/p&gt;&lt;center&gt;%7&lt;/center&gt;&lt;p&gt;Audio:&lt;/p&gt;&lt;center&gt;%8&lt;/center&gt;&lt;p&gt;Network:&lt;/p&gt;&lt;center&gt;%9&lt;/center&gt;</source>
         <translation type="unfinished">&lt;p&gt;主机名：&lt;/p&gt;&lt;center&gt;%1&lt;/center&gt;&lt;p&gt;电脑型号：&lt;/p&gt;&lt;center&gt;%2&lt;/center&gt;&lt;p&gt;Windows 版本：&lt;/p&gt;&lt;center&gt;%3&lt;/center&gt;&lt;p&gt;处理器：&lt;/p&gt;&lt;center&gt;%4&lt;/center&gt;&lt;p&gt;主板：&lt;center&gt;%5&lt;/center&gt;&lt;p&gt;显卡：&lt;/p&gt;&lt;center&gt;%6&lt;/center&gt;&lt;p&gt;内存:&lt;/p&gt;&lt;center&gt;%7&lt;/center&gt;&lt;p&gt;声卡：&lt;/p&gt;&lt;center&gt;%8&lt;/center&gt;&lt;p&gt;网卡：&lt;/p&gt;&lt;center&gt;%9&lt;/center&gt;</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="192"/>
+        <location filename="mainwindow.cpp" line="193"/>
         <source>Setting up</source>
         <translation type="unfinished">设置中</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="200"/>
+        <location filename="mainwindow.cpp" line="201"/>
         <source>Success</source>
         <translation type="unfinished">设置成功</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="234"/>
+        <location filename="mainwindow.cpp" line="235"/>
         <source>Grabbing &quot;%1&quot; failed.</source>
         <translation type="unfinished">截取&quot;%1&quot; 失败。</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="267"/>
-        <location filename="mainwindow.cpp" line="326"/>
+        <location filename="mainwindow.cpp" line="268"/>
+        <location filename="mainwindow.cpp" line="327"/>
         <source>/untitled.</source>
         <translation type="unfinished">/untitled.</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="269"/>
-        <location filename="mainwindow.cpp" line="327"/>
+        <location filename="mainwindow.cpp" line="270"/>
+        <location filename="mainwindow.cpp" line="328"/>
         <source>Save As</source>
         <translation type="unfinished">保存为</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="284"/>
+        <location filename="mainwindow.cpp" line="285"/>
         <source>Save Error</source>
         <translation type="unfinished">保存失败</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="284"/>
+        <location filename="mainwindow.cpp" line="285"/>
         <source>The image could not be saved to &quot;%1&quot;.</source>
         <translation type="unfinished">图片无法被保存到 &quot;%1&quot;。</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="294"/>
-        <location filename="mainwindow.cpp" line="359"/>
+        <location filename="mainwindow.cpp" line="295"/>
+        <location filename="mainwindow.cpp" line="360"/>
         <source>Not Saved</source>
         <translation type="unfinished">未保存</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="294"/>
+        <location filename="mainwindow.cpp" line="295"/>
         <source>Modifications not saved.Save it first?Otherwise, you will lose unsaved  modifications.</source>
         <translation type="unfinished">有未保存的更改。保存吗？否则所有更改将丢失。</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="337"/>
+        <location filename="mainwindow.cpp" line="338"/>
         <source>File Exists</source>
         <translation type="unfinished">文件存在</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="337"/>
+        <location filename="mainwindow.cpp" line="338"/>
         <source>File %1 exists.Overwrite it?</source>
         <translation type="unfinished">文件 %1 存在。覆盖保存？</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="359"/>
+        <location filename="mainwindow.cpp" line="360"/>
         <source>Modifications not saved.Save it first?Otherwise, you will lose unsaved modifications.</source>
         <translation type="unfinished">有未保存的更改。保存吗？否则所有更改将丢失。</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="457"/>
+        <location filename="mainwindow.cpp" line="458"/>
         <source>SUDA offical website</source>
         <translation type="unfinished">苏大官网</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="463"/>
+        <location filename="mainwindow.cpp" line="464"/>
         <source>SSIS offical website</source>
         <translation type="unfinished">金属材料与先进制造学院官网</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="469"/>
+        <location filename="mainwindow.cpp" line="470"/>
         <source>SUDA SIT platform offical website</source>
         <translation type="unfinished">苏大计算机公共教学平台</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="475"/>
+        <location filename="mainwindow.cpp" line="476"/>
         <source>My GitHub homepage</source>
         <translation type="unfinished">我的GitHub主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="481"/>
+        <location filename="mainwindow.cpp" line="482"/>
         <source>My Gitee homepage</source>
         <translation type="unfinished">我的 Gitee 主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="487"/>
+        <location filename="mainwindow.cpp" line="488"/>
         <source>My AtomCode homepage</source>
         <translation type="unfinished">我的 AtomCode 主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="493"/>
+        <location filename="mainwindow.cpp" line="494"/>
         <source>My RedNote homepage</source>
         <translation type="unfinished">我的小红书主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="499"/>
+        <location filename="mainwindow.cpp" line="500"/>
         <source>My ZHIHU homepage</source>
         <translation type="unfinished">我的知乎主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="505"/>
+        <location filename="mainwindow.cpp" line="506"/>
         <source>My LOFTER homepage</source>
         <translation type="unfinished">我的 LOFTER 主页</translation>
     </message>

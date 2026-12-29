@@ -2,7 +2,7 @@
 #include "ui_mainwindow.h"
 QString pwshcmd(const QString &args){
     QProcess p;
-    p.start("powershell", {"-c",args});
+    p.start("powershell", {"-nop","-c",args});
     if (!p.waitForStarted(3000)) {
         return {};
     }
@@ -41,6 +41,7 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    ui->tabWidget->setCurrentWidget(ui->tab_m);
     connect(ui->lft, &QPushButton::clicked, this, &MainWindow::onLftClicked);
     connect(ui->zh, &QPushButton::clicked, this, &MainWindow::onZhClicked);
     connect(ui->rn, &QPushButton::clicked, this, &MainWindow::onRnClicked);
@@ -164,7 +165,7 @@ void MainWindow::hwinfo(){
     QString aux=pwshcmd("(Get-CimInstance Win32_SoundDevice).Name");
     aux.replace("\r","");
     aux.replace("\n","</center><center>");
-    QString nw=pwshcmd("\"(Get-NetAdapter -Physical | Where-Object Status -eq \"Up\").InterfaceDescription\"");
+    QString nw=pwshcmd("(Get-NetAdapter -Physical | Where-Object Status -eq 'Up').InterfaceDescription");
     nw.replace("\r","");
     nw.replace("\n","</center><center>");
     ui->infotext->setText(tr("<p>Host name:</p>"
