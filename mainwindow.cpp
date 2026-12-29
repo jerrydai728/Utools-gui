@@ -61,7 +61,7 @@ MainWindow::MainWindow(QWidget *parent)
     ui->lft->installEventFilter(this);
     connect(ui->listWidget, &QListWidget::itemClicked, this, &MainWindow::onListWidgetItemClicked);
     connect(ui->pushButton_8, &QPushButton::clicked, this, &MainWindow::onPushButton_8Clicked);
-    this->lastload=QDate::currentDate();
+    this->lastload=QDate::currentDate().addDays(-1);
     connect(ui->pushButton_7, &QPushButton::clicked, this, &MainWindow::onPushButton_7Clicked);
     connect(ui->spinBox_2, &QSpinBox::valueChanged, this, &MainWindow::onSpinBox_2ValueChanged);
     connect(ui->calendarWidget_4, &QCalendarWidget::selectionChanged, this, &MainWindow::onCalendarWidget_4SelectionChanged);
