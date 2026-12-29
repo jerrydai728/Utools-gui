@@ -418,11 +418,29 @@ void MainWindow::onPushButton_7Clicked()
 
 void MainWindow::onPushButton_8Clicked()
 {
+    if(this->selected==nullptr)return;
+    QFile f(this->appdata.absolutePath()+"/countdown.txt");
+    if (!f.open(QIODevice::ReadWrite | QIODevice::Text))
+        return;
+    QStringList fo;
+    {
+        QTextStream ist(&f);
+        fo=ist.readAll().split("\n");
+    }
     int r=ui->listWidget->row(this->selected);
+    this->selected=nullptr;
     QStringList l=ui->label_4->text().split("\n");
     this->ctd.removeAt(r);
-    ui->listWidget->removeItemWidget(this->selected);
-    this->selected=nullptr;
+    ui->listWidget->takeItem(r);
+    fo.remove(r);
+    f.seek(0);
+    {
+        QTextStream ost(&f);
+        ost << fo.join("\n");
+        ost.flush();
+        f.resize(f.pos());
+    }
+    f.close();
     l.removeAt(r);
     ui->label_4->setText(l.join("\n"));
 }

@@ -300,47 +300,47 @@
         <translation type="unfinished">有未保存的更改。保存吗？否则所有更改将丢失。</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="439"/>
+        <location filename="mainwindow.cpp" line="457"/>
         <source>SUDA offical website</source>
         <translation type="unfinished">苏大官网</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="445"/>
+        <location filename="mainwindow.cpp" line="463"/>
         <source>SSIS offical website</source>
         <translation type="unfinished">金属材料与先进制造学院官网</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="451"/>
+        <location filename="mainwindow.cpp" line="469"/>
         <source>SUDA SIT platform offical website</source>
         <translation type="unfinished">苏大计算机公共教学平台</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="457"/>
+        <location filename="mainwindow.cpp" line="475"/>
         <source>My GitHub homepage</source>
         <translation type="unfinished">我的GitHub主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="463"/>
+        <location filename="mainwindow.cpp" line="481"/>
         <source>My Gitee homepage</source>
         <translation type="unfinished">我的 Gitee 主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="469"/>
+        <location filename="mainwindow.cpp" line="487"/>
         <source>My AtomCode homepage</source>
         <translation type="unfinished">我的 AtomCode 主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="475"/>
+        <location filename="mainwindow.cpp" line="493"/>
         <source>My RedNote homepage</source>
         <translation type="unfinished">我的小红书主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="481"/>
+        <location filename="mainwindow.cpp" line="499"/>
         <source>My ZHIHU homepage</source>
         <translation type="unfinished">我的知乎主页</translation>
     </message>
     <message>
-        <location filename="mainwindow.cpp" line="487"/>
+        <location filename="mainwindow.cpp" line="505"/>
         <source>My LOFTER homepage</source>
         <translation type="unfinished">我的 LOFTER 主页</translation>
     </message>
