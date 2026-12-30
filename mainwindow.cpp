@@ -132,10 +132,10 @@ void MainWindow::updateTime(){
     }
     if(QDate::currentDate()!=this->lastload){
         QString txt="";
-        for (const auto &i : this->ctd) {
+        for (const auto &i : std::as_const(this->ctd)) {
             qint64 days=QDate::currentDate().daysTo(i.second);
             if(days>0){
-                txt+=(tr("Days to %1: %2 days.").arg(i.first,days));
+                txt+=(tr("Days to %1: %2 days.").arg(i.first,QString::number(days)));
                 txt+="\n";
             }else if(days==0){
                 txt+=(tr("%1: Right Today").arg(i.first));
