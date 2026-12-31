@@ -197,7 +197,7 @@ void MainWindow::onPushButtonClicked()
     if (!f.open(QIODevice::Append | QIODevice::Text))
         return;
     QTextStream st(&f);
-    st << ui->lineEdit->text() << ":" << d.toString();
+    st <<"\n"<< ui->lineEdit->text() << ":" << d.toString();
     ui->label_3->setText(tr("Success"));
     ui->listWidget->addItem(ui->lineEdit->text()+":"+QLocale().toString(d));
     ui->label_3->setText("");
